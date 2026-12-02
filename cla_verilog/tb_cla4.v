@@ -60,12 +60,12 @@ module tb_cla4;
 
     
         $display("\n=== PART B4 : worst-case toggle A=F, B=0, Cin 0->1->0->1 ===");
-        apply(4'hF, 4'h0, 1'b0, "W1  worst toggle   F+0+0",          1'b1);
-        apply(4'hF, 4'h0, 1'b1, "W2  worst toggle   F+0+1",          1'b1);
-        apply(4'hF, 4'h0, 1'b0, "W3  worst toggle   F+0+0",          1'b1);
-        apply(4'hF, 4'h0, 1'b1, "W4  worst toggle   F+0+1",          1'b1);
-        apply(4'h0, 4'h0, 1'b0, "flush",                             1'b0);
-        apply(4'h0, 4'h0, 1'b0, "flush",                             1'b0);
+        apply(4'hF, 4'h0, 1'b0, "W1  worst toggle   F+0+0");
+        apply(4'hF, 4'h0, 1'b1, "W2  worst toggle   F+0+1");
+        apply(4'hF, 4'h0, 1'b0, "W3  worst toggle   F+0+0");
+        apply(4'hF, 4'h0, 1'b1, "W4  worst toggle   F+0+1");
+        apply(4'h0, 4'h0, 1'b0, "flush"                  );
+        apply(4'h0, 4'h0, 1'b0, "flush"                  );
 
 
         $display("\n=== all 512 vectors streamed through the registers ===");

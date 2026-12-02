@@ -96,14 +96,14 @@ module tb_simd_adder8;
         $dumpon;
 
         $display("\n=== PART B4 : worst case A=FF, B=00, Cin0 0->1->0->1 ===");
-        apply(8'hFF, 8'h00, 1'b0, 1'b0, "W1  8-bit worst case  Cin0=0",     1'b1);
-        apply(8'hFF, 8'h00, 1'b1, 1'b0, "W2  8-bit worst case  Cin0=1",     1'b1);
-        apply(8'hFF, 8'h00, 1'b0, 1'b0, "W3  8-bit worst case  Cin0=0",     1'b1);
-        apply(8'hFF, 8'h00, 1'b1, 1'b0, "W4  8-bit worst case  Cin0=1",     1'b1);
-        apply(8'hFF, 8'h00, 1'b0, 1'b1, "W5  dual 4-bit        Cin0=0",     1'b1);
-        apply(8'hFF, 8'h00, 1'b1, 1'b1, "W6  dual 4-bit        Cin0=1",     1'b1);
-        apply(8'hFF, 8'h00, 1'b0, 1'b1, "W7  dual 4-bit        Cin0=0",     1'b1);
-        apply(8'hFF, 8'h00, 1'b1, 1'b1, "W8  dual 4-bit        Cin0=1",     1'b1);
+        apply(8'hFF, 8'h00, 1'b0, 1'b0, "W1  8-bit worst case  Cin0=0");
+        apply(8'hFF, 8'h00, 1'b1, 1'b0, "W2  8-bit worst case  Cin0=1");
+        apply(8'hFF, 8'h00, 1'b0, 1'b0, "W3  8-bit worst case  Cin0=0");
+        apply(8'hFF, 8'h00, 1'b1, 1'b0, "W4  8-bit worst case  Cin0=1");
+        apply(8'hFF, 8'h00, 1'b0, 1'b1, "W5  dual 4-bit        Cin0=0");
+        apply(8'hFF, 8'h00, 1'b1, 1'b1, "W6  dual 4-bit        Cin0=1");
+        apply(8'hFF, 8'h00, 1'b0, 1'b1, "W7  dual 4-bit        Cin0=0");
+        apply(8'hFF, 8'h00, 1'b1, 1'b1, "W8  dual 4-bit        Cin0=1");
         flush;
 
         $display("\n=== PART B5 : dynamic mode switching, data fixed at 0F+01 ===");
